@@ -3,15 +3,15 @@
 // date = YYYY-MM-DD
 // title = short label shown under the embed (optional; date alone is shown if omitted)
 const POSTS = [
+    { id: "DgNb2kHEyzv", date: "2026-11-26", title: "Stocking Capy" },
+    { id: "DgJcnuITZdA", date: "2026-11-25", title: "Christmas minis" },
+    { id: "DgG7MaKEa3k", date: "2026-11-24", title: "Christmas gift packaging" },
+    { id: "DgE4XH7kWGt", date: "2026-11-23", title: "Elf & reindeer" },
+    { id: "DegJqPyAfAx", date: "2026-10-15", title: "Baby four-month rabbit" },
     { id: "DeLzx5ygZfS", date: "2026-10-07", title: "A little dancing rabbit" },
     { id: "DdO1xNpAc8E", date: "2026-09-13", title: "Rainbow milestone set" },
     { id: "DdGFPbtk6xp", date: "2026-09-09", title: "Red & yellow keepsakes" },
-    { id: "DcNPnWEEVDG", date: "2026-08-18", title: "Soft Morandi tones" },
-    { id: "DbsHglskZak", date: "2026-08-05", title: "Mickey milestone cookies" },
-    { id: "DbhutaKkbLO", date: "2026-08-01", title: "Toy Story set" },
-    { id: "DbM_mWLkdhT", date: "2026-07-24", title: "Ocean birthday cookies" },
-    { id: "DbFMRDyEWdo", date: "2026-07-21", title: "Pink zodiac keepsakes" },
-    { id: "Da2GgsokRn-", date: "2026-07-16", title: "Little pony set" }
+    { id: "DcNPnWEEVDG", date: "2026-08-18", title: "Soft Morandi tones" }
 ];
 
 const INSTAGRAM_BASE = "https://www.instagram.com/p/";
